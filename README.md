@@ -38,7 +38,7 @@ How to Run
 
 1. Clone the repository:
    
-   git clone https://github.com/YOUR_USERNAME/Car-Rental-System.git
+   git clone https://github.com/Himanshukrsahu/Car-Rental-System---Oops---C-.git
 
 2. Open in VS Code or any C++ IDE
 
